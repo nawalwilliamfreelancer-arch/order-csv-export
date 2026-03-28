@@ -1,5 +1,5 @@
 {
-  "name": "shopify-order-export",
+  "name": "order-csv-export",
   "version": "1.2.0",
   "private": true,
   "description": "Export Shopify orders to CSV, one row per line item",
